@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * { border-color: hsl(var(--border)); }
+  body { @apply bg-[#f0f2f5] font-sans; color: hsl(var(--foreground)); }
+}
+
+.federal-header {
+  background: linear-gradient(135deg, #0a3d62 0%, #1a5276 50%, #0a3d62 100%);
+}
+
+.risk-bar {
+  height: 6px;
+  border-radius: 3px;
+  background: #e5e7eb;
+}
+
+.risk-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+.classification-banner {
+  background: #c0392b;
+  color: white;
+  text-align: center;
+  padding: 4px 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.evidence-card {
+  border-left: 3px solid #0a3d62;
+  background: #f8fafc;
+}
+
+.ai-response-card {
+  border-left: 3px solid #7c3aed;
+  background: #faf5ff;
+}
+
+/* React Flow overrides */
+.react-flow__node {
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.react-flow__controls {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
